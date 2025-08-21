@@ -1,0 +1,91 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+.hero5 {
+  max-width: 1200px;
+  width: 100%;
+  margin: 150px auto 0;
+  padding: 20px;
+  background-color: #d2d0d3;
+  min-height: 800px;
+}
+
+/* Заголовок + изображение */
+.fleex {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 40px;
+  align-items: flex-start;
+}
+
+.div-h1 {
+    color: black;
+  font-size: 7px;
+  margin-top: 100px;
+  margin-left: 100px;
+  padding: 20px;
+  width: 150px;
+}
+
+.p5-img {
+  flex: 1;
+  min-width: 300px;
+}
+
+.p5-img img {
+  width: 100%;
+  max-width: 700px;
+  margin-top: 100px;
+  display: block;
+}
+
+.address-info {
+  margin-top: 60px;
+  margin-left: 100px;
+  max-width: 1000px;
+}
+
+.address-info p {
+  font-size: 20px;
+  line-height: 28px;
+  margin-bottom: 10px;
+}
+
+.coordinattar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 80px;
+  margin-top: 60px;
+}
+
+.coordinat {
+  display: flex;
+  gap: 20px;
+  align-items: flex-start;
+  max-width: 300px;
+  color: black;
+}
+
+.coordinat img {
+  width: 32px;
+  height: 32px;
+  margin-top: 5px;
+}
+.div-h1{
+    display: flex;
+}
+.coordinat p {
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 26px;
+}
+.pikmi-5{
+  margin:0 auto;
+}
+.card{  
+  max-width: 1200px;
+  margin-left: 130px;
+}
